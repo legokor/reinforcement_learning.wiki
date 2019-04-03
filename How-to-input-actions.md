@@ -24,6 +24,6 @@ Each bit represents a state of an action button. Mapped below:
 
 You can press and/or hold multiple buttons at once. 
 For instance you could pass the env.step function this `f'{128|2048:012b}'` which would mean `'100010000000'`, causing kicking while jumping.  
-1: Controlling both players at once requires a 12+12 digit binary number as a String, where the first 12 bit represents the first player's actions while the second 12 bit represents the second player's actions. For example `f'{128|2048:012b}'+f'{128|2048:012b}'`, which would mean `'100010000000100010000000'`, causing both players jumping.
+1: Controlling both players at once requires a 12+12 digit binary number as a String, where the first 12 bit represents the first player's actions while the second 12 bit represents the second player's actions. For example `f'{128|2048:012b}'+f'{128|2048:012b}'`, which would mean `'100010000000100010000000'`, causing both players jumping.  
 2: The `START` button is filtered by the environment, to be able to use it, set the `env` variable's `use_restricted_actions` attribute's value to `retro.Actions.ALL`.
 
